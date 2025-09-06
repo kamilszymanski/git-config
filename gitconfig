@@ -10,6 +10,8 @@
     ui = auto
 [core]
     editor = vim
+[init]
+    defaultBranch = master
 [merge]
     ff = only
 [pull]
