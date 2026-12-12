@@ -1,0 +1,5 @@
+set ignore-case = yes
+set mouse = yes
+set split-view-height = 90%
+set tab-size = 4
+set vertical-split = horizontal
