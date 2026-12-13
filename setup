@@ -25,5 +25,5 @@ for file in "${FILES[@]}"; do
   ln -s "$source_dir/$file" ~/".$file"
 done
 
-git config --global user.name "$username"
-git config --global user.email "$email"
+git config --file ~/.gitconfig.local user.name "$username"
+git config --file ~/.gitconfig.local user.email "$email"

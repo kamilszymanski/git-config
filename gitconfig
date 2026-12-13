@@ -25,3 +25,5 @@
     showPatch = true
 [tag]
     sort = version:refname
+[include]
+    path = ~/.gitconfig.local
