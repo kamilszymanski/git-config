@@ -10,6 +10,9 @@
     ui = auto
 [core]
     editor = vim
+    excludesfile = ~/.gitignore
+[include]
+    path = ~/.gitconfig.local
 [init]
     defaultBranch = master
 [merge]
@@ -25,5 +28,3 @@
     showPatch = true
 [tag]
     sort = version:refname
-[include]
-    path = ~/.gitconfig.local
